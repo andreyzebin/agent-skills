@@ -1,0 +1,26 @@
+# Agent Skills
+
+Skills and runnable examples for using AI agents at work and in daily life. Browse by the result you want.
+
+| Category | What you want to accomplish |
+| --- | --- |
+| [Research and Verify](skills/research-and-verify/) | Find out what happened, make sense of evidence, or check a claim. |
+| [Choose](skills/choose/) | Compare options and make a decision that fits your needs. |
+| [Create](skills/create/) | Make an artifact you can use or share. |
+| [Communicate](skills/communicate/) | Respond, explain, coordinate, or reach an agreement. |
+| [Execute](skills/execute/) | Carry out a defined task and verify its outcome. |
+| [Organize](skills/organize/) | Plan work, keep track of commitments, and follow up. |
+| [Fix and Improve](skills/fix-and-improve/) | Restore something that stopped working or improve an existing process. |
+| [Learn and Practice](skills/learn-and-practice/) | Develop an ability through examples, exercises, or feedback. |
+
+## Marketplace sellers
+
+- [Find possible copies of product-card images on Wildberries](skills/research-and-verify/wb-card-copy/) — compare image galleries and prepare findings for manual review.
+
+## Use a skill
+
+Each skill has a `SKILL.md` entry point. Open the skill directory for its setup and examples. To install it in Claude Code, Codex, DSH, or another compatible host, copy or link the **complete skill directory** into a location where that host discovers skills. For example, install `wb-card-copy/` as a unit, with its references and scripts. Run dependencies are documented per skill. [Agent Skills format](https://agentskills.io/specification)
+
+## Add a skill
+
+Put the skill in the category that best describes its main result, using `skills/<category>/<skill-name>/SKILL.md`. Keep the name stable and put any supporting files alongside the entry point. A skill can appear in several collections in this README with links to the same source directory. Add a runnable example when it helps people verify the result.
