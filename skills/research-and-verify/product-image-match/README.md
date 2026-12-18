@@ -4,6 +4,8 @@ Investigate possible reuse of product listing images. The result is a reviewable
 
 Collecting public galleries, comparing images, and preparing findings are part of this skill. Ongoing monitoring and submission of a complaint are separate workflows.
 
+Repository examples use generated images. The user supplies their own product images at run time.
+
 - [Skill entry point](SKILL.md)
 - [Setup and local demo](references/setup.md)
 - [WB browser workflow](references/wb.md)
