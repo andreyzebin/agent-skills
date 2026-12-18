@@ -19,6 +19,8 @@ Skills and runnable examples for using AI agents at work and in daily life. Brow
 
 ## Use a skill
 
+For skills that run scripts or use a browser, use an **agent with a local sandbox**. Give it a dedicated working folder and the files for the task. Enable network access for package downloads or public browsing when the workflow calls for it. Claude Code, Codex, and DSH can load the same skill directory. Follow your host's instructions to enable the local sandbox and set its permissions.
+
 Each skill has a `SKILL.md` entry point. Open the skill directory for its setup and examples. To install it in Claude Code, Codex, DSH, or another compatible host, copy or link the **complete skill directory** into a location where that host discovers skills. For example, install `product-image-match/` as a unit, with its references and scripts. Run dependencies are documented per skill. [Agent Skills format](https://agentskills.io/specification)
 
 ## Add a skill

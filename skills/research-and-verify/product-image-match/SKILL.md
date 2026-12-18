@@ -14,6 +14,15 @@ If no reference is available, ask one question: **Which product should I check? 
 - If the user supplies only a product name, start with a text search. If the results contain distinct products that would change the comparison, show the shortlist and ask which one to use.
 - Use supplied originals when available. Otherwise, use the public reference gallery and label it as a source for visual comparison.
 
+## Prepare the tools
+
+Use a local sandbox with a dedicated working folder for scripts and images. Check the available tools after identifying the product.
+
+- If the user already supplied both galleries, use the local comparison script. It needs only Python and Pillow.
+- If you need to open public listings, first check for a browser tool that can collect gallery images or a working Playwright installation. Use the existing option if it can do the job.
+- When browser setup is needed, explain it in one sentence and offer to handle it. For example: **I can set up the browser I need to check the product pages. This downloads Playwright and Chromium. Shall I do that here?** Skip the question if the user has already approved installation. Follow the [setup guide](references/setup.md) to check Python, Node.js, and the smallest missing component.
+- If the agent cannot run local commands or browsing is unavailable, ask for the listing images or gallery files the user can share and explain which comparisons you can still make.
+
 ## Investigate
 
 1. Confirm the reference listing or image set. Identify images that may come from a shared manufacturer catalog.

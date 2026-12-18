@@ -1,16 +1,33 @@
 # Setup and demo
 
-Run the commands from the `product-image-match/` skill directory. The comparison script needs Python 3.10 or newer and Pillow. Collecting a gallery also requires Node.js, npm, and Playwright.
+## Starting as a user
+
+Send an image, WB listing link, or product ID to an agent with a local sandbox. Ask it to use `product-image-match`. The agent can check and prepare its own tools. The terminal commands below are also available for manual setup.
+
+## Setup for the agent
+
+Work in a dedicated sandboxed copy of the skill. Reuse tools that already work. Local image comparison needs Python 3.10 or newer and Pillow. Install browser components only when you need to collect images and the host's browser tool cannot do it. Ask the user to confirm any installation they have not already approved.
+
+Check `python3 --version` and, for the Playwright collector, `node --version` and `npm --version`. If a prerequisite is unavailable, explain the specific blocker and offer to work with images the user can supply. Use the Python invocation available on the machine, such as `py -3` on Windows.
+
+**Image comparison on Linux or macOS.** Reuse a Python environment with Pillow or create one in the working copy.
 
 ```bash
 python3 -m venv .venv
 . .venv/bin/activate
 python -m pip install Pillow
+```
+
+On Windows PowerShell, create the environment with `py -3 -m venv .venv`. Then call `.venv\Scripts\python.exe` directly for installation and for the comparison commands below.
+
+**Browser collection.** If the working copy cannot load Playwright, add it locally. Install the managed Chromium build only if Playwright cannot launch it. Both downloads need network access.
+
+```bash
 npm install --no-save --no-package-lock playwright
 npx playwright install chromium
 ```
 
-[Playwright installation guide](https://playwright.dev/docs/library)
+Run the local demo to confirm that the browser launches, collects images, and produces a comparison. [Playwright installation guide](https://playwright.dev/docs/library) · [Playwright browsers](https://playwright.dev/docs/browsers)
 
 ## Try a local gallery
 
