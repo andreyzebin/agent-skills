@@ -6,5 +6,6 @@ Collecting public galleries, comparing images, and preparing findings are part o
 
 - [Skill entry point](SKILL.md)
 - [Setup and local demo](references/setup.md)
+- [WB browser workflow](references/wb.md)
 - [Investigation and review prompts](references/prompts.md)
 - [Scripts](scripts/)

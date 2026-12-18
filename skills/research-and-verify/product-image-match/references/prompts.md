@@ -1,8 +1,12 @@
 # Prompts
 
+## Product intake
+
+> Which product should I check? Send your WB listing URL, product ID, or a product image.
+
 ## Investigation prompt
 
-> Check for possible reuse of the images in this product listing: {URL or product ID}. The originals are in {folder}. Try image search and a search for the product name. Record the queries, the number of results, and which galleries actually opened. For the strongest candidate, show the positions of the matched images, their dHash distances, and the details that match. Flag images that multiple listings may have received from the same manufacturer. Assemble the evidence for review and leave the decision about submitting a complaint to me.
+> Check for possible reuse of the images in this product listing or product: {URL, product ID, or attached image}. Use the supplied originals if available. Try image search from the photo, and use text search if you know the product name. Record the queries, the number of results, and which galleries actually opened. For the strongest candidate, show the positions of the matched images, their dHash distances, and the details that match. Flag images that multiple listings may have received from the same manufacturer. Assemble the evidence for review and leave the decision about submitting a complaint to me.
 
 ## Independent review prompt
 

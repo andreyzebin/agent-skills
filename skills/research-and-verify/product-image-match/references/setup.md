@@ -40,6 +40,8 @@ python scripts/compare.py demo/originals candidate --offset 1 --max-distance 64
 
 ## Check a product page
 
+For WB, start with the [site-specific Playwright workflow](wb.md).
+
 1. Prepare a directory of your original images and set aside the files that establish where the work came from.
 2. Find a candidate in your browser. Pass the public page URL and a CSS selector for the gallery's `img` elements to the Playwright collector. It saves the unique image URLs it finds. Verify their positions against the page. Some galleries load more images as you advance through them. Save those frames manually if necessary. If a page is unavailable, record that limit and use any gallery images you already have.
 3. Pass both directories to `compare.py`. The JSON output lists the number of files read, any skipped files, and the matched pairs. Compare equivalent image renditions where possible. A crop, layout change, or different rendition can push a visually similar image beyond the example threshold of two bits.
