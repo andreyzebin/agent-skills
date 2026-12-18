@@ -1,6 +1,6 @@
 # Setup and demo
 
-Run the commands from the `wb-card-copy/` skill directory. The comparison script needs Python 3.10 or newer and Pillow. Collecting a gallery also requires Node.js, npm, and Playwright.
+Run the commands from the `product-image-match/` skill directory. The comparison script needs Python 3.10 or newer and Pillow. Collecting a gallery also requires Node.js, npm, and Playwright.
 
 ```bash
 python3 -m venv .venv
@@ -44,4 +44,4 @@ python scripts/compare.py demo/originals candidate --offset 1 --max-distance 64
 2. Find a candidate in your browser. Pass the public page URL and a CSS selector for the gallery's `img` elements to the Playwright collector. It saves the unique image URLs it finds. Verify their positions against the page. Some galleries load more images as you advance through them. Save those frames manually if necessary. If a page is unavailable, record that limit and use any gallery images you already have.
 3. Pass both directories to `compare.py`. The JSON output lists the number of files read, any skipped files, and the matched pairs. Compare equivalent image renditions where possible. A crop, layout change, or different rendition can push a visually similar image beyond the example threshold of two bits.
 
-The collector was verified on the local demo. The original Wildberries investigation ran in interactive Chrome. The dHash calculation comes from that investigation. The published script checks every pair between two galleries by default.
+The collector was verified on the local demo. The comparison script checks every pair between the two galleries by default.

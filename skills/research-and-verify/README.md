@@ -14,4 +14,4 @@ Use [Choose](../choose/) when the outcome is a recommendation among alternatives
 
 ## Skills
 
-- [Wildberries card copy detection](wb-card-copy/)
+- [Product image matching](product-image-match/)

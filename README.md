@@ -15,11 +15,11 @@ Skills and runnable examples for using AI agents at work and in daily life. Brow
 
 ## Marketplace sellers
 
-- [Find possible copies of product-card images on Wildberries](skills/research-and-verify/wb-card-copy/) — compare image galleries and prepare findings for manual review.
+- [Find possible copies of product listing images](skills/research-and-verify/product-image-match/) — compare image galleries and prepare findings for manual review.
 
 ## Use a skill
 
-Each skill has a `SKILL.md` entry point. Open the skill directory for its setup and examples. To install it in Claude Code, Codex, DSH, or another compatible host, copy or link the **complete skill directory** into a location where that host discovers skills. For example, install `wb-card-copy/` as a unit, with its references and scripts. Run dependencies are documented per skill. [Agent Skills format](https://agentskills.io/specification)
+Each skill has a `SKILL.md` entry point. Open the skill directory for its setup and examples. To install it in Claude Code, Codex, DSH, or another compatible host, copy or link the **complete skill directory** into a location where that host discovers skills. For example, install `product-image-match/` as a unit, with its references and scripts. Run dependencies are documented per skill. [Agent Skills format](https://agentskills.io/specification)
 
 ## Add a skill
 
