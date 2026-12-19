@@ -23,6 +23,10 @@ If a draft already exists, use a short reader brief for the cold review. Hold th
 
 Name a specific reader and their likely starting point. Ask what the material helps them notice, understand, prevent, decide, or do. Treat interest as a hypothesis about that reader. A surprising event only matters in proportion to its consequence, and general claims need broader evidence than one example.
 
+For a practical article, write the reader's job in their vocabulary and identify the work the method actually takes off their hands. Use that job to select the angle. A tool interaction, review step, or surprising log entry has value when it changes the reader's outcome or ability to repeat the workflow. A local incident can be vivid and fully evidenced while offering little reason for this audience to open the article.
+
+Try explaining the story to the reader without naming the tool or recounting the debugging. If they can still say why the story matters, put that reason in the title or lead. Establish the ordinary situation and its practical consequence before asking the reader to care about an exception. If the significance depends on a detail specific to one project, show the connection to something this reader actually encounters. When that connection is weak, keep the detail as supporting material.
+
 | Candidate angle | Reader's question | Detail that makes it worth reading | Evidence available | What would weaken the angle? |
 | --- | --- | --- | --- | --- |
 | Write the story in one sentence | Use the reader's words | Name a consequence, discovery, or hard choice | Point to something the author can show | Name the missing premise or context |
@@ -61,7 +65,13 @@ Read the plan once from the reader's side. Mark where they have a concrete reaso
 
 An incident narrative can follow discovery and investigation. An explanatory article can move from a familiar outcome to the mechanism. A reader trying to complete a task may need the answer and prerequisites first. Choose the sequence that serves the reader's purpose.
 
+For a working example or experiment, keep a continuous visible path through the original task, what the author tried, what happened, and the usable result. Place a prompt, input, or answer where a reader can act on it. Keep long logs, setup variants, measurement tables, and implementation details in local notes or individual disclosures beside the step they explain. Verify that a reader who leaves them closed can still follow the whole article. When a screenshot matters, put it at the action it explains and point out the part of the screen that matters. A short aside, lived detail, or technical source earns its place when it gives the reader a richer understanding of that moment.
+
+If the author wants a visual outline, start with a compact, readable overview they can use to move or question an episode without rereading the article. Link each card to its actual passage. Add separate views for reading order, questions the reader has, event chronology, or evidence where they help. Use labeled links for specific dependencies, such as a question answered by a later section or a result supported by a particular run. Check the overview at its opening zoom. Keep most cross-links in the detailed views if they compete with the main route.
+
 ## Worked example
+
+Synthetic automation example. A shop coordinator opens order reports from two portals every Friday and combines them by hand. In one test an agent produced the combined CSV. During the test the author also found that the parser treated an extra header row as a sale. For an audience of shop coordinators, put the weekly routine, what was delegated, the input, and the resulting file on the first screen or in the first useful section. Explain the header issue alongside the import step if it affects replication. A lead about auditing the agent's report would hide the reason this reader came. Report the single run without claiming measured time or cost savings.
 
 Synthetic notes for a piece about shared calendar reminders. A project admin assumed reminders followed a copied calendar. In a reproduction with a fresh test account, a calendar event appeared after copying and the reminder field was empty. After the reminder was set on the copied event, a notification arrived at the expected time. The author tested one account and one client version. The notes do not say whether the original event had a reminder set.
 

@@ -11,7 +11,7 @@ Start with your goal and whatever you have, such as a topic and rough notes, or 
 Try one of these requests with your materials:
 
 - “Use write-articles to find the best angle in these incident notes and outline a technical blog post for maintainers. Flag claims I still need to verify.”
-- “Use write-articles to review this draft as a first-time reader. Show me where the story loses its stakes or gets hard to follow. Leave the file untouched.”
+- “Use write-articles for a cold read. Tell me why my intended reader would open this, where the draft first helps them, and where my project details take over. Leave the file untouched.”
 - “Use write-articles to revise my draft, keep the first-person voice, and run a separate review of the revised claims. Save the result as Markdown.”
 
 Start with [SKILL.md](SKILL.md). The [editorial references](references/) hold worksheets, examples, and review prompts.
