@@ -8,6 +8,10 @@ Carry out a defined action and verify what happened. The result is a completed t
 
 Submit an approved form, publish a prepared release, book a chosen appointment, or deliver a finished file.
 
+## Available skills
+
+- [Publish a Habr Article](publish-habr-article/) — prepare an article, verify publication, and correct audience, hubs, or early issues.
+
 ## Boundaries
 
 Use [Choose](../choose/) while the person is deciding what action to take. Use [Organize](../organize/) when several actions need owners, dates, or follow-up.
