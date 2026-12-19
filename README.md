@@ -13,6 +13,10 @@ Skills and runnable examples for using AI agents at work and in daily life. Brow
 | [Fix and Improve](skills/fix-and-improve/) | Restore something that stopped working or improve an existing process. |
 | [Learn and Practice](skills/learn-and-practice/) | Develop an ability through examples, exercises, or feedback. |
 
+## Writing and publishing
+
+- [Write Articles](skills/create/write-articles/) — turn raw material into an article with a clear angle and a review of its claims.
+
 ## Marketplace sellers
 
 - [Find possible copies of product listing images](skills/research-and-verify/product-image-match/) — compare image galleries and prepare findings for manual review.

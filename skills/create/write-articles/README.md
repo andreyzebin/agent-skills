@@ -1,0 +1,15 @@
+# Write Articles
+
+Turn notes, logs, interviews, or a rough draft into an article with a clear angle and claims a reader can check. The skill covers outlines, drafts, editorial reviews, and revisions. It works for technical blogs, case studies, essays, and reported articles.
+
+## Use it
+
+Copy or link this complete directory into your agent's skill location. The core workflow uses your brief and source material. Public research uses your agent's browser or search, and independent review uses a second agent when your host supports it. No package setup is required.
+
+Try one of these requests with your materials:
+
+- “Use write-articles to find the best angle in these incident notes and outline a technical blog post for maintainers. Flag claims I still need to verify.”
+- “Use write-articles to review this draft as a first-time reader. Show me where the story loses its stakes or gets hard to follow. Leave the file untouched.”
+- “Use write-articles to revise my draft, keep the first-person voice, and run a separate review of the revised claims. Save the result as Markdown.”
+
+Start with [SKILL.md](SKILL.md). The [editorial references](references/) hold worksheets, examples, and review prompts.
