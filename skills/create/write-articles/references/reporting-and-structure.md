@@ -1,5 +1,24 @@
 # Reporting and structure
 
+## Author brief
+
+Use the brief as a set of prompts for the material at hand. A pasted draft or a few rough notes can be enough to begin.
+
+| What the author wants | Enough to start | What makes the work stronger |
+| --- | --- | --- |
+| Find an angle or plan | A topic and one concrete event, observation, question, or problem | Who might read it, what they already know, which choice or assumption the material could change, and what the author has firsthand access to |
+| Write a draft | A purpose and raw material such as notes, an interview, or research | The sequence of events, records behind key claims, before and after results, alternative explanations, photos or diagrams with captions, and a sample of the author's own writing |
+| Review or revise | The current draft and the kind of help wanted | Intended reader and venue, sections that may be changed, passages or wording to preserve, and sources for claims the reviewer should verify |
+
+When available, capture these details in the author's own words:
+
+- **A reader and a result.** Who should read this, what do they already understand, and what would make the article worth their time?
+- **What actually happened.** What did the author try, expect, and observe? What surprised them or changed their next step? Ask for the exact sequence and for a quote only if the author can verify it. For a story about an agent, get the original instruction, the relevant tool results, and the final reply so the writer can trace where a claim or framing first appeared.
+- **Evidence and limits.** Where are the notes, logs, datasets, or original sources? For a measurement, what was counted, against what baseline, in which setting, and with what sample? Ask which facts the author observed personally and which came from someone else.
+- **Voice and constraints.** A sample the author wrote, the venue and language, what must be kept, and which details or visuals may be shared. For technical how-tos, get the commands, versions, prerequisites, and example input or output where they affect reproduction.
+
+If a draft already exists, use a short reader brief for the cold review. Hold the source packet and editorial rationale until the reviewer has recorded their first read. Keep sensitive source material scoped to the claims it supports.
+
 ## Find the reader's stake
 
 Name a specific reader and their likely starting point. Ask what the material helps them notice, understand, prevent, decide, or do. Treat interest as a hypothesis about that reader. A surprising event only matters in proportion to its consequence, and general claims need broader evidence than one example.

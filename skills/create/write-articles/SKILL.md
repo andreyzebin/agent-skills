@@ -14,7 +14,11 @@ Help the author make a specific reader care, understand what happened or how som
 - **Review a draft.** Give prioritized findings with locations, reader consequences, and proposed fixes. Leave the draft intact unless edits are requested. Use [Editing and review](references/editing-and-review.md).
 - **Revise a draft.** Preserve the author's meaning, factual details, and purposeful stylistic choices. Resolve structural problems before line editing when scope permits. Use [Editing and review](references/editing-and-review.md) and consult the reporting guide if the angle or evidence needs work.
 
-Infer the likely reader and purpose from the brief and samples where possible. Ask a focused question if the answer could change the piece materially. If some evidence is missing, advance the supported work and mark what needs the author's input.
+## Gather the inputs that matter
+
+Start with what the author wants back and the material they already have. For an outline or draft, look for the reader, their reason to read, and a concrete event, example, or argument to build from. For a review or revision, start with the actual draft and the requested scope. Use the [author brief](references/reporting-and-structure.md#author-brief) to identify what would improve this particular result.
+
+Read supplied notes, links, drafts, and samples before asking for more. Infer practical defaults when the brief supports them. Ask a focused question when the answer could change the angle, a major claim, or the requested artifact. If evidence is missing, advance the supported work and mark what needs the author's input.
 
 ## Build the article around what changes
 
