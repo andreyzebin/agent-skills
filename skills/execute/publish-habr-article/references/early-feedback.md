@@ -25,3 +25,9 @@ Respond to the substance of comments. Draft a reply that answers the question, c
 2. Apply the approved changes to the existing article. For a routing fix, check the exact audience option, hub membership, and hub order before saving. Keep the article body, other settings, and assets stable unless approval covers them.
 3. Reopen or refresh the public URL and verify the same article ID and the intended changes. Compare title, body, images, tags, and any relevant cover when the task was metadata-only. Some fields are verifiable only in the editor. A stale public response can be checked with another fresh read. Repeated saves can overwrite concurrent work.
 4. Return what changed, when it was verified, and any unset or unavailable option. Record audience, article score, and author karma separately. Only monitor on a schedule when the author asked for ongoing checks.
+
+## Diagnose the reading funnel
+
+Check entry into reading, the first quarter, midpoint and completion. Use a visible comparison with similar topic, length, and reader background when available. Compare declines as proportions of people who reached the preceding stage. An entry drop can support a review of the feed promise and opening. A first-quarter drop can motivate inspecting the sections the reader reaches there. Compare the actual paragraph and its reading context before proposing a fix. Keep a useful question open at the start and deliver the first practical value early.
+
+Log the live timestamp, changed fields, and Git revision. Record the denominator when available and distinguish an exact count from a rounded UI label. Use the same metric and date range on every observation. All-time percentages retain earlier readers, and traffic sources and changing exposure can shift them after an edit. Report the nearest measured before-and-after values with elapsed time and leave room for lag. Follow [Operator commands](operator.md#statistics-and-edit-history) to plot them.

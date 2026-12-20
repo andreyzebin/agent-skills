@@ -11,6 +11,7 @@ Submit an approved form, publish a prepared release, book a chosen appointment, 
 ## Available skills
 
 - [Publish a Habr Article](publish-habr-article/) — prepare an article, verify publication, and correct audience, hubs, or early issues.
+- [VC.ru Editor](vc-editor/SKILL.md) — prepare native article blocks, verify an edit, and publish an approved draft.
 
 ## Boundaries
 

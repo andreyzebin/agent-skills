@@ -17,6 +17,7 @@ Skills and runnable examples for using AI agents at work and in daily life. Brow
 
 - [Write Articles](skills/create/write-articles/) — turn raw material into an article with a clear angle and a review of its claims.
 - [Publish a Habr Article](skills/execute/publish-habr-article/) — verify an article's format, publishing settings, and first corrections.
+- [VC.ru Editor](skills/execute/vc-editor/SKILL.md) — prepare native article blocks, verify an edit, and publish an approved draft.
 
 ## Marketplace sellers
 
