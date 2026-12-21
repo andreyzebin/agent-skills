@@ -13,7 +13,3 @@ Give your agent a WB link, product ID, or an image and ask it to find possible m
 - [WB browser workflow](references/wb.md)
 - [Investigation and review prompts](references/prompts.md)
 - [Scripts](scripts/)
-
-## Questions and beta testing
-
-Have a question about image matching or using AI in your business? Send it through the message button in the [ИИ-мастерская Telegram channel](https://t.me/ai_client_talk). I turn recurring questions into practical examples you can try yourself. I also share how I am building Galya, a system for working with customers, and welcome beta testers.

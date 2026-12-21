@@ -29,6 +29,10 @@ For skills that run scripts or use a browser, use an **agent with a local sandbo
 
 Each skill has a `SKILL.md` entry point. Open the skill directory for its setup and examples. To install it in Claude Code, Codex, DSH, or another compatible host, copy or link the **complete skill directory** into a location where that host discovers skills. For example, install `product-image-match/` as a unit, with its references and scripts. Run dependencies are documented per skill. [Agent Skills format](https://agentskills.io/specification)
 
+## Questions and beta testing
+
+Have a question about a skill or want to try an AI workflow in your business? Send a message to the [ИИ-мастерская Telegram channel](https://t.me/ai_client_talk). I turn recurring questions into examples you can try yourself. I also share how I am building Galya, a system for working with customers, and welcome beta testers.
+
 ## Add a skill
 
 Put the skill in the category that best describes its main result, using `skills/<category>/<skill-name>/SKILL.md`. Keep the name stable and put any supporting files alongside the entry point. A skill can appear in several collections in this README with links to the same source directory. Add a runnable example when it helps people verify the result.
