@@ -31,7 +31,7 @@ Each skill has a `SKILL.md` entry point. Open the skill directory for its setup 
 
 ## Questions and beta testing
 
-Have a question about a skill or want to try an AI workflow in your business? Send a message to the [ИИ-мастерская Telegram channel](https://t.me/ai_client_talk). I turn recurring questions into examples you can try yourself. I also share how I am building Galya, a system for working with customers, and welcome beta testers.
+Have a question about a skill or want to try an AI workflow in your business? Send a message to the [ИИ-мастерская Telegram channel](https://t.me/ai_workroom). I turn recurring questions into examples you can try yourself. I also share how I am building Galya, a system for working with customers, and welcome beta testers.
 
 ## Add a skill
 
