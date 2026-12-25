@@ -41,6 +41,10 @@ python3 scripts/verify.py 'https://vc.ru/topic/ID-slug' \
 
 `verify.py --observe` inventories a public post when the source plan is unavailable. Full verification checks the actual published native code, links, text, and public images against the plan. Use the exact filenames from the publication when validating older manually formatted tables.
 
+## Keep article attribution on outbound links
+
+When a destination supports per-article attribution, keep the platform source separate from the public article ID. Verify that every intended link in the article carries the same registered ID and that the destination accepts it before saving. Check links after publication by reading the anonymous article and decoding the platform's redirect target when present. For browser verification, intercept the analytics request so a test click or trial does not appear in the article's activity.
+
 ## Change the avatar
 
 Open the signed-in author's profile and select its tab before running the command. A portable file may be copied to Downloads briefly to select it in the desktop file chooser.
