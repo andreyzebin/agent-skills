@@ -20,6 +20,8 @@ Start with what the author wants back and the material they already have. For an
 
 Read supplied notes, links, drafts, and samples before asking for more. Infer practical defaults when the brief supports them. Ask a focused question when the answer could change the angle, a major claim, or the requested artifact. If evidence is missing, advance the supported work and mark what needs the author's input.
 
+For drafting, revising, or reviewing wording, load the [language profile](references/README.md#language-profiles) for the article's intended readers. Use it with the shared editorial workflow and the author's samples.
+
 ## Build the article around what changes
 
 1. **Start from the reader's reason to open the article.** Identify what they were already trying to do or understand before this project existed for them. Point to the concrete result the article can support. Keep the tool, logs, internal setbacks, and author's review process in proportion to how they help with that underlying task. Compare angles if the apparent hook needs insider context or a bigger claim than the evidence supports. Use [the reader's stake](references/reporting-and-structure.md#find-the-readers-stake).
